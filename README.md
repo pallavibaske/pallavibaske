@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Pallavi Baske 
 
-<!--
-**pallavibaske/pallavibaske** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 B.E. in Electronics & Telecommunication
+- 💼 Aspiring Software Test Engineer
+- ☁️ Learning AWS Cloud & Python
+- 🧪 Interested in Manual Testing, API Testing, Automation Testing, and AWS Cloud
 
-Here are some ideas to get you started:
+## Skills
+- Manual Testing
+- SDLC & STLC
+- Test Case Design
+- Bug Reporting
+- API Testing (Basic)
+- SQL
+- AWS (EC2, S3, IAM, ALB, Auto Scaling)
+- Git & GitHub
+- Python (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Cloud Cafe Deployment on AWS
+- Scalable Web App with ALB & Auto Scaling
+- Mobile App Testing
+- Manual Testing Project
+
+## Currently Learning
+- Advanced AWS Services
+- Python
+- Playwright
+- Automation Testing
+
+## Contact
+- 📧 Email: pallavibaske@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/pallavi-baske-6a0b80216
